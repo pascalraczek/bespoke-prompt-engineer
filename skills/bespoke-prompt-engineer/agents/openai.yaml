@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bespoke Prompt Engineer"
+  short_description: "Turn notes and references into prompts in your voice"
+  default_prompt: "Use $bespoke-prompt-engineer to turn my notes and references into one ready-to-paste prompt in my voice."
